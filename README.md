@@ -3,6 +3,10 @@
        alt="Georgelys Marcano — Frontend · UX/UI · Connected Systems"
        width="100%"
        style="border-radius: 12px;">
+  <picture>
+      <source media="(max-width: 600px)" srcset="./images/banner-github-georgelys-v5.svg">
+      <img src="./assets/banner.png" alt="Banner de mi proyecto" width="100%">
+  </picture>
 </p>
 <!--# 👩‍💻 Georgelys Marcano-->
 
